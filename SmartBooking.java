@@ -22,7 +22,7 @@ public class SmartBooking {
         
         
         
-        System.out.println("-----------------------------------------");
+        System.out.println("----------------------------------------");
         System.out.println("|   Welcome to our Booking System!   |");
         System.out.println("----------------------------------------");
 
