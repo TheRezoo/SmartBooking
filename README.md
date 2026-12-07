@@ -1,5 +1,6 @@
 # SmartBooking
 
-Made by:
-Razan Alharbi 461209185
+| Name | Universty Number |
+|------|-------|
+| Razan Alharbi | 461209185 |
 
