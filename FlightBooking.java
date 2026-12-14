@@ -1,3 +1,5 @@
+package smartbooking;
+
 import java.util.Scanner;
 
 private class FlightBooking implements Booking{
