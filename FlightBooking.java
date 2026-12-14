@@ -2,7 +2,7 @@ package smartbooking;
 
 import java.util.Scanner;
 
-private class FlightBooking implements Booking{
+public class FlightBooking implements Booking{
   private String name;
   private String destination;
 
