@@ -1,4 +1,6 @@
 import java.util.Scanner;
+package smartbooking;
+
 
 public class CinemaBooking implements Booking {
   
