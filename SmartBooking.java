@@ -3,7 +3,6 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Main.java to edit this template
  */
 package smartbooking;
-import java.util.Arrays;
 import java.util.Scanner;
 /**
  *
@@ -55,22 +54,22 @@ public class SmartBooking {
                     break;
                 case 2:
                      if(bookingNumbers < numOfBookings.length) {
-                        HotelBooking room = new HotelBooking();
-                        room.enterDetails(input);
+                        FlightBooking flight = new FlightBooking();
+                        flight.enterDetails(input);
                         bookingNumbers++;
     
-                        room.confirmBooking();
+                        flight.confirmBooking();
                     } else {
                         System.out.println("Booking is full, Sorry");
                     }
                     break;
                 case 3: 
                      if(bookingNumbers < numOfBookings.length) {
-                        HotelBooking room = new HotelBooking();
-                        room.enterDetails(input);
+                        CinemaBooking movie = new CinemaBooking();
+                        movie.enterDetails(input);
                         bookingNumbers++;
     
-                        room.confirmBooking();
+                        movie.confirmBooking();
                     } else {
                         System.out.println("Booking is full, Sorry");
                     }
@@ -79,7 +78,7 @@ public class SmartBooking {
                     System.out.println("Exiting system.... thank you!");
                     break;
                 default:
-                    System.out.println("Invalid Option, please select between 1 to 5");
+                    System.out.println("Invalid Option, please select between 1 to 4");
             }
             
         } while (choice != 4);
