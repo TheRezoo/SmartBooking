@@ -2,6 +2,6 @@
 
 | Name | Universty Number |
 |------|-------|
-| Razan Alharbi | 461209185 |
-| Rateel | ------------ |
+| Razan Alharbi | Main, HotelBooking and Interface |
+| Ratel | FlightBooking and CinemaBooking |
 
